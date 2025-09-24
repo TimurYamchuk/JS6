@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>UNIX Timestamp</title>
+</head>
+<body>
+    <h2>UNIX Timestamp</h2>
+    <p>Кількість секунд від UNIX-часу: <span id="timestamp"></span></p>
+
+    <script>
+        // Отримуємо поточний UNIX timestamp у секундах
+        function getUnixTimestamp() {
+            return Math.floor(Date.now() / 1000);
+        }
+
+        // Виводимо на сторінку
+        document.getElementById('timestamp').textContent = getUnixTimestamp();
+    </script>
+</body>
+</html>
